@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "name": "MoMo Man",
+    "area": "Koteshwor",
+    "type": "Momo shop",
+    "dish": "Veg momo",
+    "price_npr": 110,
+    "price_source": "Foodganj menu",
+    "last_checked": "2026-12-20",
+    "note": "Same menu: buff momo Rs 120, chicken momo Rs 150. Seti Opi Marga."
+  },
+  {
+    "id": 2,
+    "name": "Momo Hub",
+    "area": "Koteshwor",
+    "type": "Momo shop",
+    "dish": "Veg steam momo",
+    "price_npr": 180,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "App showed Rs 180 with Rs 225 crossed out. Buff steam Rs 200, chicken steam Rs 220."
+  },
+  {
+    "id": 3,
+    "name": "Chicken Station Koteshwor",
+    "area": "Koteshwor",
+    "type": "Fast food",
+    "dish": "Veg steam momo",
+    "price_npr": 182.75,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Normal price Rs 215, app showed 15% off. Veg khaja set Rs 323 after discount."
+  },
+  {
+    "id": 4,
+    "name": "Koteshwor Burger House",
+    "area": "Koteshwor",
+    "type": "Fast food",
+    "dish": "Veg steam momo",
+    "price_npr": 208.42,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Also has khaja sets (veg khaja set Rs 343.28) and khana sets."
+  },
+  {
+    "id": 5,
+    "name": "Sinka",
+    "area": "Koteshwor",
+    "type": "Momo shop",
+    "dish": "Veg steam momo",
+    "price_npr": 224.99,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Normal price Rs 249.99, app showed 10% off."
+  },
+  {
+    "id": 6,
+    "name": "Express Masu Chiura",
+    "area": "Koteshwor",
+    "type": "Restaurant",
+    "dish": "Buff chowmein",
+    "price_npr": 250,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Chicken chowmein Rs 275. Buff fried rice Rs 300."
+  },
+  {
+    "id": 7,
+    "name": "Pokhareli Lumbini Tandoori & Restaurant",
+    "area": "Koteshwor",
+    "type": "Restaurant",
+    "dish": "Veg chowmein",
+    "price_npr": 130,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Veg khana set Rs 200, plain paratha Rs 65, tandoori roti Rs 25."
+  },
+  {
+    "id": 8,
+    "name": "Pisa by Amore Pizza",
+    "area": "Koteshwor",
+    "type": "Fast food",
+    "dish": "Veg steam momo",
+    "price_npr": 190,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "A pizza place, but its momo is cheap. App lists it as Koteshwor, Lalitpur."
+  },
+  {
+    "id": 9,
+    "name": "Famous Laphing House",
+    "area": "Balkumari",
+    "type": "Street food",
+    "dish": "Plain laphing",
+    "price_npr": 65,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Mix laphing Rs 80, egg laphing Rs 110. Balkumari branch."
+  },
+  {
+    "id": 10,
+    "name": "Chautari Cafe and Marsi Thakali",
+    "area": "Tinkune",
+    "type": "Restaurant",
+    "dish": "Veg steam momo",
+    "price_npr": 198,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Buff steam momo Rs 200, chicken steam momo Rs 220."
+  },
+  {
+    "id": 11,
+    "name": "The Everest Momo Center",
+    "area": "Tinkune",
+    "type": "Momo shop",
+    "dish": "Veg momo",
+    "price_npr": 155,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Buff momo Rs 190. Veg chowmein Rs 160."
+  },
+  {
+    "id": 12,
+    "name": "Olla Porky Station",
+    "area": "Tinkune",
+    "type": "Fast food",
+    "dish": "Veg chowmein",
+    "price_npr": 200,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Normal price Rs 250, app showed 20% off. Buff chowmein Rs 260 after discount."
+  },
+  {
+    "id": 13,
+    "name": "Eleven Restro & Sekuwa Palace",
+    "area": "Sinamangal",
+    "type": "Restaurant",
+    "dish": "Veg thukpa",
+    "price_npr": 200,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Veg chowmein Rs 240, veg khana set Rs 410."
+  },
+  {
+    "id": 14,
+    "name": "Bhandari Sekuwa Corner",
+    "area": "Sinamangal",
+    "type": "Restaurant",
+    "dish": "Veg steam momo",
+    "price_npr": 200,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Veg khana set Rs 300, bhuteko chiura Rs 100."
+  },
+  {
+    "id": 15,
+    "name": "Hotel Bayberry",
+    "area": "Sinamangal",
+    "type": "Restaurant",
+    "dish": "Veg momo",
+    "price_npr": 200,
+    "price_source": "Pathao Food menu",
+    "last_checked": "2026-12-20",
+    "note": "Buff momo Rs 250, chicken momo Rs 300."
+  }
+]

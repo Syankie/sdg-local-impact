@@ -1,0 +1,334 @@
+/* Colours live here so I can change them in one place */
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --ink: #1b2430;
+  --muted: #55606e;
+  --brand: #1d4e89;
+  --brand-dark: #14375f;
+  --line: #d5dbe3;
+  --good: #1e7a46;
+  --warn-bg: #fff4d6;
+  --warn-line: #e0b84c;
+  --error: #b3261e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+a {
+  color: var(--brand);
+}
+
+:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 2px;
+}
+
+/* ---------- header (flexbox) ---------- */
+.site-header {
+  background: var(--brand-dark);
+  color: #fff;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.8rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.logo {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-list {
+  display: flex;
+  gap: 1.2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  color: #fff;
+}
+
+/* ---------- main layout ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+
+section {
+  margin-top: 2rem;
+}
+
+.hero h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.about p {
+  max-width: 70ch;
+}
+
+.warning {
+  background: var(--warn-bg);
+  border-left: 5px solid var(--warn-line);
+  padding: 0.7rem 1rem;
+}
+
+/* ---------- controls ---------- */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.control label,
+.field label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="search"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 0.55rem;
+  font-size: 1rem;
+  border: 1px solid #7a8594;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.control.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.control.check label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.control.check input {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* ---------- summary ---------- */
+.summary {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  background: #e8f0fa;
+  border: 1px solid #b9cde6;
+  border-radius: 6px;
+}
+
+.summary-line {
+  margin: 0.2rem 0;
+}
+
+.message {
+  min-height: 1.5rem;
+  font-weight: bold;
+  color: var(--error);
+}
+
+/* ---------- cards (grid) ---------- */
+.card-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.card h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.1rem;
+}
+
+.card .where {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.price {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 0.6rem 0 0.2rem;
+}
+
+.dish {
+  margin: 0;
+}
+
+/* price bar: width is set from JavaScript */
+.bar-track {
+  background: #e3e8ee;
+  height: 8px;
+  border-radius: 4px;
+  margin: 0.5rem 0;
+}
+
+.bar {
+  background: var(--brand);
+  height: 8px;
+  border-radius: 4px;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0.4rem 0;
+}
+
+.source {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0.4rem 0 0.8rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  background: #e8f0fa;
+  border: 1px solid #b9cde6;
+  padding: 0.1rem 0.5rem;
+  border-radius: 10px;
+}
+
+.btn {
+  background: var(--brand);
+  color: #fff;
+  border: 0;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--brand-dark);
+}
+
+.save-btn {
+  background: #fff;
+  color: var(--brand);
+  border: 2px solid var(--brand);
+}
+
+.save-btn:hover {
+  background: #e8f0fa;
+}
+
+.save-btn.saved {
+  background: var(--brand);
+  color: #fff;
+}
+
+/* ---------- form ---------- */
+form {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 1rem;
+  border-radius: 6px;
+  max-width: 520px;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.error {
+  color: var(--error);
+  margin: 0.25rem 0 0;
+  min-height: 1.2rem;
+  font-size: 0.9rem;
+}
+
+.ok {
+  color: var(--good);
+  font-weight: bold;
+}
+
+footer {
+  background: var(--brand-dark);
+  color: #fff;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+footer p {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- tablet ---------- */
+@media (min-width: 700px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .controls {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+  }
+
+  .control {
+    flex: 1 1 200px;
+  }
+
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- laptop ---------- */
+@media (min-width: 1000px) {
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

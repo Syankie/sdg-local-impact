@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sasto Khaja Koteshwor</title>
+  <meta name="description" content="Cheap momo, chowmein and khaja near Koteshwor, Kathmandu, with prices you can search, filter and sort.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="logo">Sasto Khaja Koteshwor</p>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#places">Places</a></li>
+          <li><a href="#add">Add a place</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Where can I eat well near Koteshwor without spending much?</h1>
+      <p>15 momo shops, khaja spots and small restaurants around Koteshwor, Tinkune, Balkumari and Sinamangal. Compare the price of one dish and find the cheapest one.</p>
+    </section>
+
+    <section id="about" class="about">
+      <h2>Why this matters</h2>
+      <p>This site is for SDG 2, Zero Hunger. Hunger in Nepal has gone down a lot, but food is still not easy to afford for everyone. About 37 percent of Nepal's people are moderately or severely food insecure (SAWTEE report for SACIN, October 2025). Undernourishment fell from 17 percent in 2000 to 5.7 percent in 2023 (NDRI and PRI, 2025).</p>
+      <p>Most of us who study around Koteshwor eat out every day. A plate of momo can cost Rs 110 in one shop and Rs 225 in another, and nobody puts those prices in one place. If a student or office worker can find the Rs 110 plate in 10 seconds, that is a small win for affordable food.</p>
+      <p class="warning"><strong>Please read:</strong> these prices come from online menus (Foodganj and Pathao Food), not from the shop counter. Delivery apps are often a bit higher than the price in the shop. Check before you go.</p>
+    </section>
+
+    <section id="places" aria-labelledby="places-heading">
+      <h2 id="places-heading">Find a place</h2>
+
+      <div class="controls">
+        <div class="control">
+          <label for="search">Search by name, area or dish</label>
+          <input type="search" id="search" placeholder="e.g. momo, Tinkune">
+        </div>
+
+        <div class="control">
+          <label for="type-filter">Type of place</label>
+          <select id="type-filter">
+            <option value="all">All types</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label for="sort-by">Sort by</label>
+          <select id="sort-by">
+            <option value="none">As listed</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </div>
+
+        <div class="control check">
+          <input type="checkbox" id="only-saved">
+          <label for="only-saved">Show only my saved places</label>
+        </div>
+      </div>
+
+      <div class="summary" id="summary" aria-live="polite">
+        <p class="summary-line" id="summary-count"></p>
+        <p class="summary-line" id="summary-avg"></p>
+        <p class="summary-line" id="summary-cheap"></p>
+      </div>
+
+      <p id="message" class="message" role="status"></p>
+
+      <div id="card-list" class="card-list"></div>
+    </section>
+
+    <section id="add" aria-labelledby="add-heading">
+      <h2 id="add-heading">Know a place that is missing?</h2>
+      <p>Add it here. It is saved only in your own browser.</p>
+
+      <form id="place-form" novalidate>
+        <div class="field">
+          <label for="f-name">Name of the place</label>
+          <input type="text" id="f-name" required>
+          <p class="error" id="err-name"></p>
+        </div>
+
+        <div class="field">
+          <label for="f-area">Area</label>
+          <input type="text" id="f-area" required placeholder="e.g. Koteshwor">
+          <p class="error" id="err-area"></p>
+        </div>
+
+        <div class="field">
+          <label for="f-type">Type</label>
+          <select id="f-type" required>
+            <option value="">Choose one</option>
+            <option>Momo shop</option>
+            <option>Fast food</option>
+            <option>Street food</option>
+            <option>Restaurant</option>
+          </select>
+          <p class="error" id="err-type"></p>
+        </div>
+
+        <div class="field">
+          <label for="f-dish">Dish you checked the price of</label>
+          <input type="text" id="f-dish" required placeholder="e.g. Veg momo">
+          <p class="error" id="err-dish"></p>
+        </div>
+
+        <div class="field">
+          <label for="f-price">Price in rupees</label>
+          <input type="number" id="f-price" required min="1" step="1">
+          <p class="error" id="err-price"></p>
+        </div>
+
+        <button type="submit" class="btn">Add this place</button>
+        <p id="form-ok" class="ok" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for Web Technology (BIT60124), Assignment 1, Phoenix College of Management. Prices were looked up on 20 December 2026 and can change. See sources.md for where each record came from.</p>
+  </footer>
+
+</body>
+</html>
