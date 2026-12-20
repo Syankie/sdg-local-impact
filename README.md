@@ -5,8 +5,7 @@ A one-page website that compares the price of one simple dish (usually veg momo)
 - **SDG:** SDG 2, Zero Hunger (affordable food)
 - **Problem:** Prices for the same plate of momo differ a lot between shops, and nobody lists them in one place.
 - **Who it helps:** students and office workers who eat out near Koteshwor every day.
-- **Live link:** https://YOUR-USERNAME.github.io/sdg-local-impact/  (add your link here after publishing)
-
+- **Live link:** https://syankie.github.io/sdg-local-impact/
 ## Features
 - Cards built from `data.json` with `fetch()`
 - Search by name, area or dish (as you type)
