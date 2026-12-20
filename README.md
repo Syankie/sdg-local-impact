@@ -17,7 +17,7 @@ A one-page website that compares the price of one simple dish (usually veg momo)
 - Small price bar on each card, made with plain HTML and CSS
 
 ## Files
-`index.html`, `style.css`, `script.js`, `data.json`, `sources.md`, `NETWORK.md`, `AI_LOG.md`
+`index.html`, `style.css`, `script.js`, `data.json`, `images/`, `sources.md`, `NETWORK.md`, `AI_LOG.md`, `lighthouse.png`
 
 ## How to run it
 `fetch()` does not work when you double click `index.html`. Use the Live Server extension in VS Code, or open the GitHub Pages link.
